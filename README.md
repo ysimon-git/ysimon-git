@@ -83,7 +83,7 @@ and machine learning techniques.
 
 **Technologies:** Python, Machine Learning, Data Science.
 
-[View project](https://www.kaggle.com/code/yvessim/roadtraffic-rainfall-caraccidents)
+[View project on Kaggle](https://www.kaggle.com/code/yvessim/roadtraffic-rainfall-caraccidents)
 
 ---
 
