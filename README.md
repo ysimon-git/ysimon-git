@@ -67,7 +67,23 @@ a REST API and a React frontend.
 [Frontend](https://github.com/ysimon-git/Events_Frontend_React19)
 
 ---
+### 📊 Machine Learning – Road Traffic, Rainfall & Car Accidents
 
+Data science project exploring the relationships between
+road traffic, rainfall and car accidents using Python
+and machine learning techniques.
+
+**Main topics**
+
+- Data exploration and preparation
+- Statistical analysis
+- Data visualization
+- Machine learning
+- Analysis of traffic, weather and road accident data
+
+**Technologies:** Python, Machine Learning, Data Science.
+
+[View project](https://www.kaggle.com/code/yvessim/roadtraffic-rainfall-caraccidents)
 
 ---
 
