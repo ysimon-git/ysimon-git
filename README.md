@@ -1,16 +1,73 @@
-## Hi there 👋
 
-<!--
-**ysimon-git/ysimon-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Yves Simon
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Software Developer – Data & Business Analysis
+
+**.NET | C# | Angular | SQL Server**
+
+Business Applications • Data Management • Software Architecture
+
+📍 Belgium
+
+</div>
+## Featured projects
+
+### 🛒 EShop – Microservices Architecture
+
+Full-stack e-commerce application based on a microservices architecture.
+
+**Key features**
+
+- Catalog and product management
+- Shopping basket and order management
+- Authentication and JWT security
+- Communication between independent services
+- Clean Architecture, DDD and CQRS
+
+**Technologies:** .NET 10, Angular 22, SQL Server,
+Entity Framework Core, REST API, Signals.
+
+[Backend](https://github.com/ysimon-git/EShop-backend) |
+[Frontend](https://github.com/ysimon-git/EShop-frontend) |
+[Live application](https://eshop.portfolio-ysi.be)
+
+---
+
+### 🎁 Crowdfunding Application
+
+Full-stack application allowing users to contribute
+to the funding of selected products.
+
+**Key features**
+
+- Product and contribution management
+- Funding progress tracking
+- Secure administration
+- User authentication and authorization
+- Responsive user interface
+
+**Technologies:** .NET, Angular, SQL Server,
+ASP.NET Core Identity, JWT, EF Core.
+
+[Backend](https://github.com/ysimon-git/ProjetCagnotte-Backend-V2) |
+[Frontend](https://github.com/ysimon-git/ProjetCagnotte-Frontend-V2)
+
+---
+
+### 📋 Events Management
+
+Full-stack event management application with
+a REST API and a React frontend.
+
+**Technologies:** .NET 8, React 19, REST API, JWT.
+
+[Backend](https://github.com/ysimon-git/Events_backend_api_rest_net8.0) |
+[Frontend](https://github.com/ysimon-git/Events_Frontend_React19)
+
+---
+
+
+---
+
