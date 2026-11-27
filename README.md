@@ -14,7 +14,7 @@ Business Applications • Data Management • Software Architecture
 </div>
 ## Featured projects
 
-### 🛒 EShop – Microservices Architecture
+### 🛒 EShop – Microservices Architecture [See live application](https://eshop.portfolio-ysi.be)
 
 Full-stack e-commerce application based on a microservices architecture.
 
